@@ -200,7 +200,7 @@ then
         -m ${mu} \
         --coal ${coal} \
         --num_samples ${num_samples} \
-        -i ${outp2ut} \
+        -i ${output} \
         -o ${output} \
         --num_proposals ${num_proposals} \
         --dist ${output}.dist \
